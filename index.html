@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+
+<body>
+    <div class="d-flex flex-column justify-content-center card" id="colorPickerContainer">
+        <h1 class="color-picker-heading">Color Picker</h1>
+
+        <div>
+            <button class="color-picker-button button-1" onclick="sandColor()">#e0e0e0</button>
+            <button class="color-picker-button button-2" onclick="greenColor()">#6fcf97</button>
+            <button class="color-picker-button button-3" onclick="blueColor()">#56ccf2</button>
+            <button class="color-picker-button button-4" onclick="violetColor()">#bb6bd9</button>
+        </div>
+
+        <p class="background-color">
+            Background Color : <span id="selectedColorHexCode">#ffffff</span>
+        </p>
+
+        <p>Try clicking on one of the colors above to change the background color of this page!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
